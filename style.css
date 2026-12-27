@@ -34,3 +34,9 @@ dialog[data-presentation="transparent"] #detail-images img{background:transparen
 .works:not(.index-view) .project#sae-jipyeong .artwork-btn{width:100%;height:auto}
 .works:not(.index-view) .project#sae-jipyeong .artwork-btn img{width:100%;height:auto;max-height:76svh;object-fit:contain}
 @media(max-width:600px){.about h1{font-size:17px}.works:not(.index-view) .project[data-presentation="image"] .artwork-btn img{max-height:70svh}.works:not(.index-view) .project#sae-jipyeong .project-media{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Equal optical scale for the connection lettering; preserve intrinsic widths. */
+.works:not(.index-view) #connection .project-media{container-type:inline-size}
+.works:not(.index-view) #connection .project-media .artwork-btn img{width:auto;height:9.4cqw;max-width:100%;object-fit:contain;object-position:left center}
+#detail[data-project="connection"] #detail-images{container-type:inline-size}
+#detail[data-project="connection"] #detail-images img{width:auto;height:10.4cqw;max-width:100%;object-fit:contain;object-position:left center}
