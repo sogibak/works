@@ -24,19 +24,12 @@ dialog[data-presentation="wordmark"] #detail-images img{background:transparent}
 .project[data-presentation="transparent"] .artwork-btn{background:transparent}
 dialog[data-presentation="transparent"] #detail-images img{background:transparent}
 
-/* Larger name and artwork sized to fit within the gallery viewport. */
+/* Preserve the adjusted name size and restore full-width gallery artwork. */
 .about h1{font-size:17px;line-height:1.2;margin-bottom:15px;letter-spacing:-.035em}
-.works:not(.index-view) .project-media{align-items:flex-start}
-.works:not(.index-view) .project[data-presentation="image"] .artwork-btn{display:flex;align-items:flex-start;justify-content:flex-start;width:auto;max-width:100%;background:transparent}
-.works:not(.index-view) .project[data-presentation="image"] .artwork-btn img{display:block;width:auto;max-width:100%;height:auto;max-height:min(76svh,680px);object-fit:contain;object-position:left top}
-.works:not(.index-view) .project[data-presentation="transparent"] .artwork-btn img{max-height:min(66svh,580px);object-fit:contain;object-position:left top}
-.works:not(.index-view) .project#sae-jipyeong .project-media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
-.works:not(.index-view) .project#sae-jipyeong .artwork-btn{width:100%;height:auto}
-.works:not(.index-view) .project#sae-jipyeong .artwork-btn img{width:100%;height:auto;max-height:76svh;object-fit:contain}
-@media(max-width:600px){.about h1{font-size:17px}.works:not(.index-view) .project[data-presentation="image"] .artwork-btn img{max-height:70svh}.works:not(.index-view) .project#sae-jipyeong .project-media{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.works:not(.index-view) .project[data-presentation="wordmark"] .project-media .artwork-btn{padding:3.5% 0;}
 
 /* Equal optical scale for the connection lettering; preserve intrinsic widths. */
 .works:not(.index-view) #connection .project-media{container-type:inline-size}
-.works:not(.index-view) #connection .project-media .artwork-btn img{width:auto;height:9.4cqw;max-width:100%;object-fit:contain;object-position:left center}
+.works:not(.index-view) #connection .project-media .artwork-btn img{width:auto;height:10.5cqw;max-width:100%;object-fit:contain;object-position:left center}
 #detail[data-project="connection"] #detail-images{container-type:inline-size}
 #detail[data-project="connection"] #detail-images img{width:auto;height:10.4cqw;max-width:100%;object-fit:contain;object-position:left center}
